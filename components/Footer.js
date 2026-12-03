@@ -1,5 +1,9 @@
 import styles from './Footer.module.css';
 import { Heart } from 'lucide-react';
+import { version } from '../package.json';
+
+// "1.0.0" -> "1.0"; patch releases show in full ("1.0.1")
+const shownVersion = version.replace(/\.0$/, '');
 
 export default function Footer() {
   return (
@@ -10,7 +14,7 @@ export default function Footer() {
             Creado por <span className={styles.name}>Cristián Pozo Labbé</span> y <span className={styles.name}>Diego Pozo Labbé</span>
           </p>
           <p className={styles.copyright}>
-            © 2026 Todos los derechos reservados
+            © 2026 Todos los derechos reservados · Versión {shownVersion} · Región Metropolitana
           </p>
         </div>
         

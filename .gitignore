@@ -48,3 +48,6 @@ yarn-error.log*
 next-env.d.ts
 /data/PROCESO-DE-ADMISI*/
 /data/Simce+*/
+
+# full nationwide dataset: regions not yet published (local only)
+/data/private/

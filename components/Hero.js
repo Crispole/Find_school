@@ -14,6 +14,9 @@ export default function Hero() {
           Explora los mejores establecimientos educacionales de Providencia, Ñuñoa, Santiago, Las Condes y más. 
           Información detallada sobre aranceles, dependencia y opiniones reales.
         </p>
+        <p className={styles.notice}>
+          Por ahora cubrimos solo la Región Metropolitana. Pronto sumaremos más regiones.
+        </p>
       </div>
     </section>
   );

@@ -70,6 +70,12 @@
     margin-bottom: 2rem;
 }
 
+.notice {
+    font-size: 0.95rem;
+    font-weight: 600;
+    opacity: 0.85;
+}
+
 @media (max-width: 768px) {
     .hero {
         padding: 4rem 1rem;
