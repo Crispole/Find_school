@@ -68,12 +68,13 @@
     opacity: 0.9;
     line-height: 1.6;
     margin-bottom: 2rem;
+    color: white;
 }
 
 .notice {
     font-size: 0.95rem;
     font-weight: 600;
-    opacity: 0.85;
+    color: white;
 }
 
 @media (max-width: 768px) {

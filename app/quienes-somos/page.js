@@ -31,7 +31,7 @@ export default function QuienesSomos() {
             La decisión educativa más importante, respaldada por datos profundos.
           </h1>
           <p className={styles.heroSubtitle}>
-            Explora, compara y conecta con una red de más de 500 colegios de la Región Metropolitana. 
+            Explora, compara y conecta con una red de más de 1.300 colegios de la Región Metropolitana. 
             Información transparente creada por expertos en economía y educación.
           </p>
           <div className={styles.heroButtons}>
